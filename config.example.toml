@@ -1,0 +1,28 @@
+# Copy to config.toml and fill in values for real email usage.
+[imap]
+host = "imap.gmail.com"
+port = 993
+username = "your_email@example.com"
+password = "your_app_password"  # Use app passwords or OAuth for Gmail
+
+[smtp]
+enabled = false
+host = "smtp.gmail.com"
+port = 587
+username = "your_email@example.com"
+password = "your_app_password"
+from_addr = "your_email@example.com"
+
+[filter]
+subject_terms = ["support", "query", "request", "help"]
+
+[rag]
+kb_dir = "app/kb"
+max_chunks = 3
+chunk_size = 700
+
+[llm]
+provider = "openai"  # "openai" or "none"
+model = "gpt-4o-mini"
+api_key_env = "OPENAI_API_KEY"
+temperature = 0.3

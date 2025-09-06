@@ -1,0 +1,34 @@
+[
+  {
+    "id": "m001",
+    "from": "arun.kumar@example.com",
+    "to": "support@acme.io",
+    "subject": "URGENT: Cannot access my Premium account (Support)",
+    "date": "2025-09-06T03:33:15.142975",
+    "body": "Hi team,\nI cannot access my Premium account immediately. It says 'credential mismatch'. Phone: +91-98765-43210. Product: Acme Premium v2.3. Alternate email: arun.alt@example.com\nThis is critical \u2014 I have a client demo in 1 hour!\nThanks,\nArun"
+  },
+  {
+    "id": "m002",
+    "from": "meera.singh@example.com",
+    "to": "support@acme.io",
+    "subject": "Help: Billing query regarding overcharge",
+    "date": "2025-09-05T21:33:15.142998",
+    "body": "Hello Support,\nI think I was overcharged last month. Could you please check invoice INV-12345? I\u2019m a bit frustrated because I raised a ticket last week and didn\u2019t get details.\nRegards,\nMeera\nContact: 9876543210"
+  },
+  {
+    "id": "m003",
+    "from": "rajat.verma@example.com",
+    "to": "support@acme.io",
+    "subject": "Feature request: Export to CSV (Request)",
+    "date": "2025-09-05T02:33:15.143002",
+    "body": "Hi,\nLoving the product so far! Could you add an 'Export to CSV' option for reports? Not urgent. Email me at rajat.alt@example.com.\nThanks,\nRajat"
+  },
+  {
+    "id": "m004",
+    "from": "nisha.patel@example.com",
+    "to": "support@acme.io",
+    "subject": "Support: App keeps crashing on Android 14",
+    "date": "2025-09-06T04:48:15.143021",
+    "body": "Team,\nThe app crashes whenever I try to upload a photo on Android 14. This is affecting my work. Please help ASAP.\nRegards,\nNisha"
+  }
+]
